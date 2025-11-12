@@ -52,15 +52,15 @@ async def on_member_join(member):
         if channel:
             # Customize your welcome message here
             welcome_message = f"""
+            
+
 Welcome to the server, {member.mention}! 🎉
 
 We're excited to have you here. To claim your **$WLT**, please follow these steps:
-
 1.  First, we'd love to know more about you! Please make a self-introduction in the `#self-introduction` channel.
 2.  Sign up on https://randseed.org. If you are an existing user, please skip this step
 2.  **Go to** the `#$wlt` channel.
 3.  **Type your username on randseed.org**.
-
 If you have any questions, feel free to ask in `#support`!
             """
             
